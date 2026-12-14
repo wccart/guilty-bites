@@ -1,0 +1,17 @@
+{
+  "name": "放纵手账 · 私人饮食记录",
+  "short_name": "放纵手账",
+  "description": "记录奶茶、饮料、咖啡、垃圾食品与自定义饮食的私人手账小程序",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#FAF7F2",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
